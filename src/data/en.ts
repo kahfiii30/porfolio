@@ -223,7 +223,7 @@ export const portfolioData = {
     {
       title: "OG STORE SAMARINDA",
       role: "Head of Social Media",
-      period: "JULY 2025 — PRESENT",
+      period: "JUNE 2025 — PRESENT",
       responsibilities:
         "Supporting digital marketing, content planning, and creative operations across multiple gadget retail branches. Managing promotional campaigns, product data organization, and visual direction.",
     },
