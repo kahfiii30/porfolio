@@ -238,7 +238,7 @@ bekerja dengan lebih cerdas?"`,
     {
       title: "OG STORE SAMARINDA",
       role: "Media Sosial / Pemasaran / Operasional Digital",
-      period: "Saat Ini / Baru Saja",
+      period: "Juni 2025 — Sekarang",
       responsibilities:
         "Mendukung pemasaran digital, perencanaan konten, dan operasional kreatif di berbagai cabang ritel gadget. Mengelola kampanye promosi, pengorganisasian data produk, dan arahan visual.",
     },
