@@ -237,7 +237,7 @@ bekerja dengan lebih cerdas?"`,
   experience: [
     {
       title: "OG STORE SAMARINDA",
-      role: "Media Sosial / Pemasaran / Operasional Digital",
+      role: "Head of Social Media",
       period: "Juni 2025 — Sekarang",
       responsibilities:
         "Mendukung pemasaran digital, perencanaan konten, dan operasional kreatif di berbagai cabang ritel gadget. Mengelola kampanye promosi, pengorganisasian data produk, dan arahan visual.",
