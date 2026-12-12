@@ -78,7 +78,7 @@ bekerja dengan lebih cerdas?"`,
       category: "Social Media · Meta Ads · Conversion",
       shortDescription: "Connecting content, paid distribution,\ncustomer conversations and conversion\nfor a multi-branch gadget retailer.",
       slug: "og-store",
-      image: "/images/projects/ogstore.png",
+      image: "/images/projects/ogstore-insight.png",
       workedOn: ["Konten", "Kampanye", "Kreatif", "Operasional"],
       responsibilities: [
         "Perencanaan konten media sosial",
@@ -118,7 +118,7 @@ bekerja dengan lebih cerdas?"`,
       category: "Marketing Strategy • Business Diagnosis • UMKM",
       shortDescription: "Diagnosis dulu. Lingkup kerja kedua. Eksekusi ketiga.",
       slug: "kahfi-audit",
-      image: "/images/projects/audit.png",
+      image: "/images/projects/audit-site.jpg",
       description:
         "Kahfi Audit Marketing adalah proyek independen yang berfokus membantu bisnis kecil memahami masalah di seluruh perjalanan pelanggan digital mereka.",
       areas: [
@@ -138,7 +138,7 @@ bekerja dengan lebih cerdas?"`,
       shortDescription:
         "Konsep aplikasi web keuangan pribadi yang dirancang untuk membantu pengguna memahami posisi keuangan mereka dengan lebih jelas.",
       slug: "wealthpilot",
-      image: "/images/projects/wealthpilot.png",
+      image: "/images/projects/wealthpilot-login.jpg",
       features: [
         "Pelacakan keuangan bulanan",
         "Pelacakan utang",

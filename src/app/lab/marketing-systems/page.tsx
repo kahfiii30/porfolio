@@ -18,23 +18,23 @@ export default async function MarketingSystemsPage() {
       <AnimatedText 
         text={data.title} 
         as="h1"
-        className="text-5xl md:text-8xl lg:text-9xl font-bold tracking-tighter leading-none mb-12"
+        className="text-4xl md:text-5xl font-semibold tracking-tight leading-tight mb-12"
       />
       
       <FadeIn delay={0.2}>
-        <p className="text-xl md:text-2xl text-white/70 leading-relaxed max-w-2xl font-medium mb-32 border-l border-accent pl-6">
+        <p className="text-xl md:text-2xl text-muted leading-relaxed max-w-2xl font-medium mb-16 border-l border-accent pl-6">
           {data.subtitle}
         </p>
       </FadeIn>
 
-      <div className="flex flex-col gap-32">
+      <div className="flex flex-col gap-16">
         <FadeIn delay={0.3}>
-          <h2 className="text-sm font-mono tracking-widest text-accent mb-12 uppercase">{data.section1Title}</h2>
-          <p className="text-lg md:text-xl text-white/80 leading-relaxed whitespace-pre-line mb-12">
+          <h2 className="text-sm font-semibold text-accent mb-12 uppercase">{data.section1Title}</h2>
+          <p className="text-lg md:text-xl text-ink leading-relaxed whitespace-pre-line mb-12">
             {data.section1Text}
           </p>
           
-          <div className="p-8 md:p-16 border border-white/10 rounded-3xl bg-white/[0.02]">
+          <div className="p-8 md:p-16 border border-line rounded-3xl bg-soft">
             <div className="flex flex-col gap-8 relative">
               <div className="absolute left-6 top-8 bottom-8 w-px bg-gradient-to-b from-accent/50 via-accent/20 to-transparent md:left-1/2 md:-ml-[0.5px]" />
               
@@ -44,7 +44,7 @@ export default async function MarketingSystemsPage() {
                   <div className="absolute left-6 w-2 h-2 rounded-full bg-accent md:left-1/2 md:-ml-1 z-10" />
                   <div className="w-full md:w-1/2 pl-16 md:pl-0">
                     <h3 className="text-2xl font-bold tracking-tight mb-2">{item.step}</h3>
-                    <p className="text-white/50">{item.desc}</p>
+                    <p className="text-muted">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -53,15 +53,15 @@ export default async function MarketingSystemsPage() {
         </FadeIn>
 
         <FadeIn delay={0.4}>
-          <h2 className="text-sm font-mono tracking-widest text-accent mb-12 uppercase">{data.section2Title}</h2>
-          <p className="text-lg md:text-xl text-white/80 leading-relaxed whitespace-pre-line mb-12">
+          <h2 className="text-sm font-semibold text-accent mb-12 uppercase">{data.section2Title}</h2>
+          <p className="text-lg md:text-xl text-ink leading-relaxed whitespace-pre-line mb-12">
             {data.section2Text}
           </p>
           
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {data.touchpoints.map((touchpoint) => (
-              <div key={touchpoint} className="p-6 border border-white/10 rounded-2xl flex flex-col gap-4 bg-black hover:border-accent transition-colors">
-                <div className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center">
+              <div key={touchpoint} className="p-6 border border-line rounded-2xl flex flex-col gap-4 bg-paper hover:border-accent transition-colors">
+                <div className="w-8 h-8 rounded-full bg-soft flex items-center justify-center">
                   <div className="w-2 h-2 rounded-full bg-accent" />
                 </div>
                 <span className="font-bold">{touchpoint}</span>

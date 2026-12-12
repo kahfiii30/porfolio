@@ -63,7 +63,7 @@ export const portfolioData = {
       category: "Social Media · Meta Ads · Conversion",
       shortDescription: "Connecting content, paid distribution,\ncustomer conversations and conversion\nfor a multi-branch gadget retailer.",
       slug: "og-store",
-      image: "/images/projects/ogstore.png",
+      image: "/images/projects/ogstore-insight.png",
       workedOn: ["Content", "Campaign", "Creative", "Operations"],
       responsibilities: [
         "Social media content planning",
@@ -103,7 +103,7 @@ export const portfolioData = {
       category: "Marketing Strategy • Business Diagnosis • UMKM",
       shortDescription: "Diagnosis first. Scope second. Execution third.",
       slug: "kahfi-audit",
-      image: "/images/projects/audit.png",
+      image: "/images/projects/audit-site.jpg",
       description:
         "Kahfi Audit Marketing is an independent project focused on helping small businesses understand problems across their digital customer journey.",
       areas: [
@@ -123,7 +123,7 @@ export const portfolioData = {
       shortDescription:
         "Personal finance web application concept designed to help users understand their financial position more clearly.",
       slug: "wealthpilot",
-      image: "/images/projects/wealthpilot.png",
+      image: "/images/projects/wealthpilot-login.jpg",
       features: [
         "Monthly financial tracking",
         "Debt tracking",

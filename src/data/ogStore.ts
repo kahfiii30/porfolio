@@ -48,7 +48,7 @@ export const ogStoreData = {
       heroDesc: "...untuk retailer gadget multi-cabang.",
       
       snapshotNum: "00 — Snapshot",
-      snapshotTitle: "PROJECT SNAPSHOT",
+      snapshotTitle: "Project snapshot",
       snapshotData: {
         objective: "Increase brand reach, audience growth, customer conversations and conversion through social media.",
         problem: "OG Store operates in a fast-moving retail gadget environment. Prices change. Stock changes. Promotions change. Content must communicate product information clearly while still attracting attention and encouraging customer conversations.",
@@ -84,7 +84,7 @@ export const ogStoreData = {
       reachFootnote: "Perbandingan satu bulan dari Instagram Insights. Gabungan distribusi organik dan berbayar; faktor musiman bisa ikut berpengaruh.",
       
       contentNum: "03 — Efisiensi Format Konten",
-      contentTitle: "DIFFERENT FORMATS. DIFFERENT JOBS.",
+      contentTitle: "Different formats, different jobs",
       contentDesc: "Postingan memperdalam interaksi, Reel membantu discovery.",
       postLabel: "Posts",
       postData: "higher interaction density",
@@ -94,7 +94,7 @@ export const ogStoreData = {
       strategyIntDesc: "rasio interaksi-per-tayangan Postingan (1,82%) sedikit lebih tinggi dibanding Reel (1,25%). Digunakan format konten yang berbeda untuk objektif yang berbeda alih-alih menganggap semua format sama.",
       
       whatChangedNum: "04 — What Changed",
-      whatChangedTitle: "WHAT CHANGED BEHIND THE NUMBERS?",
+      whatChangedTitle: "What changed behind the numbers",
       whatChangedSubtitle: "Results matter, but the decisions behind them matter too.",
       whatChangedBlocks: [
         { title: "CONTENT PLANNING", desc: "Organized content around promotion, education, urgency and product information." },
@@ -123,7 +123,7 @@ export const ogStoreData = {
       relativeImp2: "+50.0% RELATIVE IMPROVEMENT",
       
       backgroundNum: "06 — Background",
-      backgroundTitle: "FROM SELLING TO UNDERSTANDING WHY PEOPLE BUY.",
+      backgroundTitle: "From selling to understanding why people buy",
       backgroundCopy: "Before leading social media, I worked directly with customers in sales.\n\nThat experience taught me how people ask, compare, hesitate, evaluate price, and decide to buy.\n\nToday I use that understanding when developing content, handling customer conversations, and thinking about conversion.",
       backgroundRole: "Sales Promotion Staff\nPT Intinya Teknologi / Selfie Time",
       backgroundAchievement: "★ Selected as Favorite Staff #3 across 60 store branches.",
@@ -156,7 +156,7 @@ export const ogStoreData = {
       heroDesc: "...for a multi-branch gadget retailer.",
       
       snapshotNum: "00 — Snapshot",
-      snapshotTitle: "PROJECT SNAPSHOT",
+      snapshotTitle: "Project snapshot",
       snapshotData: {
         objective: "Increase brand reach, audience growth, customer conversations and conversion through social media.",
         problem: "OG Store operates in a fast-moving retail gadget environment. Prices change. Stock changes. Promotions change. Content must communicate product information clearly while still attracting attention and encouraging customer conversations.",
@@ -192,7 +192,7 @@ export const ogStoreData = {
       reachFootnote: "Single-month comparison from Instagram Insights. Organic and paid distribution combined; seasonal factors may contribute.",
       
       contentNum: "03 — Content Format Efficiency",
-      contentTitle: "DIFFERENT FORMATS. DIFFERENT JOBS.",
+      contentTitle: "Different formats, different jobs",
       contentDesc: "Posts deepened interaction. Reels supported discovery.",
       postLabel: "Posts",
       postData: "higher interaction density",
@@ -202,7 +202,7 @@ export const ogStoreData = {
       strategyIntDesc: "Interaction-to-impression ratio for Posts (1.82%) was slightly higher than Reels (1.25%). Used different content formats for different objectives instead of treating every format equally.",
       
       whatChangedNum: "04 — What Changed",
-      whatChangedTitle: "WHAT CHANGED BEHIND THE NUMBERS?",
+      whatChangedTitle: "What changed behind the numbers",
       whatChangedSubtitle: "Results matter, but the decisions behind them matter too.",
       whatChangedBlocks: [
         { title: "CONTENT PLANNING", desc: "Organized content around promotion, education, urgency and product information." },
@@ -231,7 +231,7 @@ export const ogStoreData = {
       relativeImp2: "+50.0% RELATIVE IMPROVEMENT",
       
       backgroundNum: "06 — Background",
-      backgroundTitle: "FROM SELLING TO UNDERSTANDING WHY PEOPLE BUY.",
+      backgroundTitle: "From selling to understanding why people buy",
       backgroundCopy: "Before leading social media, I worked directly with customers in sales.\n\nThat experience taught me how people ask, compare, hesitate, evaluate price, and decide to buy.\n\nToday I use that understanding when developing content, handling customer conversations, and thinking about conversion.",
       backgroundRole: "Sales Promotion Staff\nPT Intinya Teknologi / Selfie Time",
       backgroundAchievement: "★ Selected as Favorite Staff #3 across 60 store branches.",
